@@ -1,0 +1,9 @@
+﻿# Ignore everything by default, then allow only core PCR/OI + Spot research files
+*
+!.gitignore
+!README.md
+!nifty_0dte_pcr_oi_spot_directional.py
+!nifty_0dte_pcr_oi_sweep_and_buy.py
+!NIFTY_0DTE_PCR_OI_Spot_SHORT_OPPOSITE_SL30_2026-12-13.xlsx
+!NIFTY_0DTE_PCR_OI_DelayedStart_And_BuyAligned_2026-12-13.xlsx
+!NIFTY_0DTE_PCR_OI_Whitepaper_Vidyasagar_Patil.pdf
